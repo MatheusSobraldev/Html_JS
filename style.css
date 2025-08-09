@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container{
+    margin: 80px auto;
+    max-width: 600px;
+    width: 100%;
+}
+
+form{
+    margin-top: 40px;
+}
+
+input, button{
+    display: block;
+    margin-bottom: 8px;
+    padding: 8px;
+    width: 100%;
+}
+
+button{
+    background-color: blue;
+    color: aliceblue;
+    font-size: 15px;
+    border: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(84, 84, 230);
+}
+
+.mensagem-valida{
+    background-color: greenyellow;
+    padding: 8px;
+    font-size: 12px;
+    display: none;
+}
+
+.valor-erro{
+    background-color: red;
+    padding: 8px;
+    font-size: 12px;
+    margin-bottom: 4px;
+    display: none;
+}

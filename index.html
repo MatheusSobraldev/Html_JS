@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Conta</h1>
+        <h2>Conta do Usuario</h2>
+        <form id="formulario">
+            <input type="number" required placeholder="Valor A" id="valorA">
+            <p class="valor-erro"> 
+                <b>Error!</b> Os numeros nao foram validos.
+            </p>
+            <input type="number" required placeholder="Valor B" id="valorB">
+            <button type="submit" id="botao"> Enviar </button>
+        </form>
+        <p class="mensagem-valida">
+           Sucesso! O valor de <b>100</b> é maior que o valor de <b>50</b>
+        </p>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
